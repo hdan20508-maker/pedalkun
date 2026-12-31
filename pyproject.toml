@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pedalkun"
+version = "1.0.0"
+description = "Piano recordings to MIDI: Transkun v2's notes with a better sustain pedal"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT AND CC-BY-NC-SA-4.0"
+license-files = ["LICENSE", "LICENSE-WEIGHTS.md"]
+dependencies = ["transkun==2.0.1", "torch>=2.1", "numpy", "pretty_midi", "soundfile", "soxr"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+pedalkun = "pedalkun.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pedalkun = ["weights/*.pt"]
