@@ -6,18 +6,13 @@ The notes come from [Transkun v2](https://github.com/Yujia-Yan/Transkun), unchan
 
 [Open in Colab](https://colab.research.google.com/github/hdan20508-maker/pedalkun/blob/main/PedalKun.ipynb)
 
-While this repository is private, Colab needs access too: tick "Include private repos" when it asks to connect to GitHub, and add a [GitHub token](https://github.com/settings/personal-access-tokens) that can read this repository as a Colab secret named `GITHUB_TOKEN`.
-
 ## Install
 
 Python 3.9 or newer.
 
 ```bash
-gh auth setup-git
 pip install git+https://github.com/hdan20508-maker/pedalkun
 ```
-
-The first line is needed only while this repository is private: it lets pip use your [GitHub CLI](https://cli.github.com) login.
 
 WAV, FLAC and MP3 work as they are. Other formats, such as M4A, need [ffmpeg](https://ffmpeg.org).
 
